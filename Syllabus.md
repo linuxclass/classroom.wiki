@@ -1,8 +1,8 @@
 ## Basic Information
 
-**_Instructor_**:         Daniel Amaya
-**_Email_**:              daniel@groklinux.com
-**_Lab Time_**:           Sunday, 2:00 - 4:00PM (PST)
+**_Instructor_**:         Daniel Amaya  
+**_Email_**:              daniel@groklinux.com  
+**_Lab Time_**:           Sunday, 2:00 - 4:00PM (PST)  
 **_RocketChat_**:         https://groklinux.com
 
 ## Course Description
